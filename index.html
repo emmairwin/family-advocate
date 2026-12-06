@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#313131">
-  <meta name="description" content="Experienced companionship, practical care, family support and advocacy in Sooke, Metchosin and Shirley, BC. Flexible support from $40/hour.">
+  <meta name="description" content="Non-medical support in Sooke, Metchosin and Shirley, BC: companionship, family advocacy and optional pet therapy visits with Dusk. From $40/hour.">
   <meta name="robots" content="index, follow">
   <link rel="canonical" href="https://family-advocate.ca/">
   <link rel="icon" type="image/png" href="logo-detail.png">
@@ -13,12 +13,12 @@
   <meta property="og:locale" content="en_CA">
   <meta property="og:url" content="https://family-advocate.ca/">
   <meta property="og:title" content="Family Advocate | Experienced, Compassionate, Non-Medical Support | Sooke BC">
-  <meta property="og:description" content="Experienced companionship, practical care, family support and advocacy in Sooke, Metchosin and Shirley, BC. Flexible support from $40/hour.">
+  <meta property="og:description" content="Non-medical support in Sooke, Metchosin and Shirley, BC: companionship, family advocacy and optional pet therapy visits with Dusk. From $40/hour.">
   <meta property="og:image" content="https://family-advocate.ca/logo-detail.png">
   <meta property="og:image:alt" content="Family Advocate dandelion logo">
   <meta name="twitter:card" content="summary">
   <meta name="twitter:title" content="Family Advocate | Experienced, Compassionate, Non-Medical Support | Sooke BC">
-  <meta name="twitter:description" content="Experienced companionship, practical care, family support and advocacy in Sooke, Metchosin and Shirley, BC. Flexible support from $40/hour.">
+  <meta name="twitter:description" content="Non-medical support in Sooke, Metchosin and Shirley, BC: companionship, family advocacy and optional pet therapy visits with Dusk. From $40/hour.">
   <meta name="twitter:image" content="https://family-advocate.ca/logo-detail.png">
   <meta name="twitter:image:alt" content="Family Advocate dandelion logo">
   <title>Family Advocate | Experienced, Compassionate, Non-Medical Support | Sooke BC</title>
@@ -30,7 +30,7 @@
     "url": "https://family-advocate.ca",
     "image": "https://family-advocate.ca/logo-detail.png",
     "email": "family-advocate-contact@proton.me",
-    "description": "Experienced companionship, practical care, family support and advocacy in Sooke, Metchosin and Shirley, BC.",
+    "description": "Non-medical support in Sooke, Metchosin and Shirley, BC: companionship, family advocacy and optional pet therapy visits with Dusk. From $40/hour.",
     "priceRange": "$40/hour",
     "address": { "@type": "PostalAddress", "addressLocality": "Sooke", "addressRegion": "BC", "addressCountry": "CA" },
     "areaServed": ["Sooke", "Metchosin", "Shirley"],
@@ -41,7 +41,8 @@
       "In-home support",
       "Medical appointment accompaniment",
       "Family advocacy and care coordination",
-      "Disability and education support"
+      "Disability and education support",
+      "Pet therapy visits with a canine companion"
     ]
   }
   </script>
@@ -197,9 +198,17 @@
       content: "";
       pointer-events: none;
     }
-    .hero-copy { position: relative; z-index: 1; max-width: 770px; }
+    .hero-layout { display: flex; justify-content: center; text-align: center; }
+    .hero-copy { position: relative; z-index: 1; display: flex; max-width: 900px; align-items: center; flex-direction: column; }
+    .hero-portraits { display: flex; align-items: center; justify-content: center; gap: 20px; margin-bottom: 30px; }
+    .hero-portrait { position: relative; width: clamp(130px, 17vw, 190px); aspect-ratio: 1; overflow: hidden; border: 5px solid var(--white); border-radius: 50%; box-shadow: 0 8px 24px rgba(49,49,49,.16); }
+    .hero-portrait img { display: block; width: 100%; height: 100%; object-fit: cover; }
+    .hero-portrait--dusk img { object-position: center 22%; }
+    .hero-portrait--emma::after, .hero-portrait--dusk::after { position: absolute; inset: 45% 0 0; background: linear-gradient(transparent, rgba(0,0,0,.68)); content: ""; pointer-events: none; }
+    .hero-portrait--emma span, .hero-portrait--dusk span { position: absolute; z-index: 1; right: 12px; bottom: 10px; left: 12px; color: white; font-family: var(--serif); font-size: 1.25rem; text-shadow: 0 1px 3px rgba(0,0,0,.7); }
+    .hero h1 { max-width: 900px; }
     .hero h1 span { color: var(--charcoal); font-style: italic; }
-    .hero .intro { margin-bottom: 30px; }
+    .hero .intro { max-width: 670px; margin-bottom: 30px; }
     .hero-meta { margin: 22px 0 0; color: var(--muted); font-size: .85rem; }
 
     .banner {
@@ -271,13 +280,6 @@
     }
     .approach p { margin-bottom: 0; color: var(--ink); font-weight: 650; }
     .approach-photo { display: block; width: 17%; min-width: 90px; height: auto; margin: 0 0 14px; border-radius: 4px; }
-    .dusk-note { display: grid; grid-template-columns: 150px 1fr; gap: 24px; align-items: center; margin-top: 30px; padding: 24px; border: 1px solid var(--line); background: var(--white); }
-    .dusk-photo-wrap { position: relative; width: 150px; aspect-ratio: 1; overflow: hidden; border-radius: 4px; }
-    .dusk-photo-wrap::after { position: absolute; inset: 40% 0 0; background: linear-gradient(transparent, rgba(0,0,0,.65)); content: ""; pointer-events: none; }
-    .dusk-photo { display: block; width: 100%; height: 100%; object-fit: cover; }
-    .dusk-note h3 { position: absolute; z-index: 1; right: 12px; bottom: 8px; left: 12px; margin: 0; color: white; font-family: var(--serif); font-size: 1.5rem; font-weight: 400; text-shadow: 0 1px 3px rgba(0,0,0,.7); }
-    .dusk-note p { margin-bottom: 0; color: var(--muted); }
-
     .options-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 60px; align-items: center; }
     .options-card { padding: clamp(30px, 5vw, 54px); background: var(--stone); }
     .options-card p { margin: 15px 0 0; color: #5e5955; font-size: .9rem; }
@@ -313,8 +315,6 @@
       .service-grid { grid-template-columns: 1fr; }
       .about-grid { grid-template-columns: 1fr; gap: 24px; }
       .about-title { position: static; }
-      .dusk-note { grid-template-columns: 120px 1fr; gap: 18px; padding: 20px; }
-      .dusk-photo-wrap { width: 120px; }
       .options-grid { gap: 35px; }
     }
     @media (max-width: 600px) {
@@ -329,9 +329,9 @@
       .hero-copy { max-width: 100%; }
       .hero h1 { max-width: 520px; font-size: clamp(2.8rem, 12vw, 4rem); }
       .hero .intro { max-width: 460px; font-size: 1rem; }
+      .hero-portraits { gap: 12px; margin-bottom: 24px; }
+      .hero-portrait { width: min(38vw, 160px); border-width: 4px; }
       .experience-groups { grid-template-columns: 1fr; }
-      .dusk-note { grid-template-columns: 1fr; }
-      .dusk-photo-wrap { width: min(100%, 220px); }
       .service-grid { grid-template-columns: 1fr; }
       .service-card { padding: 25px; }
       .options-grid, .contact-grid { grid-template-columns: 1fr; gap: 35px; }
@@ -364,9 +364,20 @@
     <section class="hero">
       <div class="wrap hero-layout">
         <div class="hero-copy">
+          <div class="hero-portraits" aria-label="Emma and Dusk">
+            <div class="hero-portrait hero-portrait--emma">
+              <img src="emma.avif" alt="Emma, Family Advocate" width="100" height="100">
+              <span>Emma</span>
+            </div>
+            <div class="hero-portrait hero-portrait--dusk">
+              <img src="dusk.jpg" alt="Dusk, Emma's mini schnauzer" loading="eager">
+              <span>Dusk</span>
+            </div>
+          </div>
           <p class="eyebrow">Family support · Sooke, Metchosin &amp; Shirley</p>
-          <h1>An extra pair of hands. <span>Someone in your corner.</span></h1>
-          <p class="intro">Experienced, compassionate support for seniors, youth and families in Sooke, Metchosin and Shirley.</p>
+          <h1>An extra pair of hands <span>(and paws, if helpful).</span></h1>
+          <p class="intro">Someone in your corner, offering experienced, compassionate support for seniors, youth and families in Sooke, Metchosin and Shirley.</p>
+          <p class="hero-meta">Calm, cuddly mini schnauzer available for visits too.</p>
           <a class="button" href="#contact">Let's talk about what you need <span class="arrow" aria-hidden="true">→</span></a>
         </div>
       </div>
@@ -389,14 +400,7 @@
         <div class="about-title">
           <p class="eyebrow">About me</p>
           <h2>Hi, my name is Emma.</h2>
-          <img class="profile" src="profile.png" alt="Emma, Family Advocate" width="100" height="100">
-          <div class="dusk-note">
-            <div class="dusk-photo-wrap">
-              <img class="dusk-photo" src="dusk.jpg" alt="Dusk, Emma's mini schnauzer" loading="lazy">
-              <h3>Meet Dusk</h3>
-            </div>
-            <p>Calm, cuddly mini schnauzer available for visits too.</p>
-          </div>
+          <img class="profile" src="emma.avif" alt="Emma, Family Advocate" width="100" height="100">
         </div>
         <div class="about-copy">
           <p>I've spent decades supporting family members, friends, and private clients through complicated situations, from everyday caregiving to navigating health care, education, and disability services. I enjoy applying what I've learned to help others.</p>
